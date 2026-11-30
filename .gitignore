@@ -9,3 +9,5 @@ _site
 Gemfile.lock
 node_modules/
 vendor
+# Omics research section not built yet; remove this line when the page is ready
+assets/img/projects/Omics/

@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /blog/
-title: notebooks
+title: news & outreach
 nav: true
 nav_order: 3
 pagination:

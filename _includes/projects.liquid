@@ -1,5 +1,6 @@
 <div class="grid-sizer"></div>
-<div class="grid-item">
+{% assign card_sizes = "(max-width: 575px) 100vw, 300px" %}{% if project.wide %}{% assign card_sizes = "(max-width: 575px) 100vw, 610px" %}{% endif %}
+<div class="grid-item{% if project.wide %} grid-item--wide{% endif %}">
   <a href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
     <div class="card hoverable">
       {% if project.img %}
@@ -7,7 +8,7 @@
           include figure.liquid
           loading="eager"
           path=project.img
-          sizes = "250px"
+          sizes = card_sizes
           alt="project thumbnail"
         %}
       {% endif %}
